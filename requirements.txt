@@ -24,7 +24,7 @@ flask-sqlalchemy==3.1.1
     # via -r requirements.in
 fonttools==4.69.1
     # via matplotlib
-gunicorn==23.0.0
+gunicorn==27.0.1
     # via -r requirements.in
 idna==3.22
     # via requests
@@ -55,9 +55,7 @@ numpy==2.5.5
     #   matplotlib
     #   music21
 packaging==26.4
-    # via
-    #   gunicorn
-    #   matplotlib
+    # via matplotlib
 pillow==13.0.0
     # via matplotlib
 psycopg2-binary==2.9.13
